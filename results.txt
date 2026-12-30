@@ -1,0 +1,26 @@
+Source shape, missing cells and duplicate keys (724, 18) (0, 0)
+int64             11
+float64            5
+datetime64[ns]     1
+int32              1
+Name: count, dtype: int64
+       previous week       cnt
+count        724.000   724.000
+mean        4530.594  4534.898
+std         1926.069  1921.108
+min           22.000    22.000
+25%         3214.000  3214.000
+50%         4566.000  4566.000
+75%         5987.500  5987.500
+max         8714.000  8714.000
+Correlation 0.7566
+Above median 362
+SELECT segment,count(*) AS n,avg("cnt") AS mean_value FROM records GROUP BY segment ORDER BY segment
+ segment   n  mean_value
+       1 174    2906.851
+       2 182    5203.967
+       3 184    5663.766
+       4 184    4283.799
+Start and end 2012-10-03 00:00:00 2012-12-31 00:00:00
+prior week MAE 1450.46 bias 409.7
+forest MAE 1570.7 bias 158.4

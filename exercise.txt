@@ -1,0 +1,4 @@
+Sample variance of group sizes 22.667
+Probability of first group under uniform row sampling 0.2403
+Most frequent groups ['3', '4']
+Unique labels 4
